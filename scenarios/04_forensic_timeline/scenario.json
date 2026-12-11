@@ -1,0 +1,7 @@
+{
+  "title": "Suspicious account on web01",
+  "specialization": "forensic-reconstruction",
+  "difficulty": "medium",
+  "summary": "Reconstruct an intrusion timeline from collected logs and system files. Every conclusion must cite the evidence line that supports it.",
+  "run_args": []
+}

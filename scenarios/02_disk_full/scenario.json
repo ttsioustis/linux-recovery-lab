@@ -1,0 +1,7 @@
+{
+  "title": "Notes service crashed: data volume full",
+  "specialization": "system-recovery",
+  "difficulty": "medium",
+  "summary": "A runaway debug dump filled the data volume and the service will not start. Free space without losing customer data.",
+  "run_args": ["--tmpfs", "/data:rw,size=8m,mode=0755"]
+}

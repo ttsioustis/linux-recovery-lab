@@ -1,0 +1,7 @@
+{
+  "title": "Corrupted orders database",
+  "specialization": "system-recovery",
+  "difficulty": "medium",
+  "summary": "The live SQLite database is corrupted. Recover to the latest consistent state from a backup plus a change journal, and preserve evidence.",
+  "run_args": []
+}

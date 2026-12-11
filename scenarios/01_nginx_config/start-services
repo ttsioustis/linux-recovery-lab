@@ -1,0 +1,11 @@
+#!/bin/sh
+# Starts the services this host is supposed to run. Safe to run again.
+if pgrep -x nginx >/dev/null; then
+    echo "nginx already running"
+    exit 0
+fi
+if nginx; then
+    echo "nginx started"
+else
+    echo "nginx failed to start" >&2
+fi

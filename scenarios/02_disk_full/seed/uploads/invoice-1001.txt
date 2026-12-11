@@ -1,0 +1,4 @@
+INVOICE 1001
+Customer: Acme GmbH
+Amount: 1,250.00 EUR
+Status: paid

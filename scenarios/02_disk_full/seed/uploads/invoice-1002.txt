@@ -1,0 +1,4 @@
+INVOICE 1002
+Customer: Globex AG
+Amount: 980.50 EUR
+Status: open

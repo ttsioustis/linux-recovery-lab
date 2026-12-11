@@ -1,0 +1,6 @@
+{
+  "schema_version": 3,
+  "customers": 128,
+  "last_invoice": 1002,
+  "feature_flags": {"pdf_export": true, "reminders": false}
+}

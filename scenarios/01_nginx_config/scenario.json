@@ -1,0 +1,7 @@
+{
+  "title": "Shop website down after a config change",
+  "specialization": "system-recovery",
+  "difficulty": "easy",
+  "summary": "nginx will not start after a deploy; three independent faults must be found and fixed without weakening security.",
+  "run_args": []
+}
